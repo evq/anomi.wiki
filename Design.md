@@ -1,3 +1,5 @@
+Data-storage handled by PostGRE and Redis
+
 User {  
   id : 1,2,3  
   last_active: 2015/5/4/1337  
